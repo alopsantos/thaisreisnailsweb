@@ -33,7 +33,7 @@ const Dashboard: React.FC = () => (
           </li>
           <li>
             <FaMapMarkerAlt size={24} />
-            <a href="https://www.google.com.br/maps/dir//-25.4437278,-54.4028833/@-25.4437629,-54.4029315,21z/data=!4m2!4m1!3e0" target="_blank" title="Localização do meu espaço.">
+            <a href="https://maps.app.goo.gl/4UKB2Fu8YSdR2Ciz6" target="_blank" title="Localização do meu espaço.">
               Localização
             </a>
           </li>
